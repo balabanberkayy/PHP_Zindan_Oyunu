@@ -1,1 +1,22 @@
-{}
+{
+    "name": "balabanberkayy/php-zindan-oyunu",
+    "description": "Tohumlu Rastgele Zindan Kesif Oyunu (Roguelike)",
+    "type": "project",
+    "require": {
+        "php": ">=8.2"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "*",
+        "phpstan/phpstan": "*"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Tests\\": "tests/"
+        }
+    }
+}

@@ -1,0 +1,20 @@
+[
+    {
+        "id": "usr_admin",
+        "username": "admin",
+        "password": "$2y$10$.z9eYvZ7q\/OI2ITyrkLcB.mrwTrCKqqPhgXm9RVUxQEcteKAYy59q",
+        "role": "admin"
+    },
+    {
+        "id": "usr_demo",
+        "username": "oyuncu1",
+        "password": "$2y$10$JsuQLp8mQqx2GC8ojwwn8elFxKygeHftOgmpdnBVPzTGM9B1s5e2i",
+        "role": "player"
+    },
+    {
+        "id": "usr_6b0723123c3c15.21688839",
+        "username": "deneme",
+        "password": "$2y$10$dop9KMWJwxmYNhK\/2fvLlOtskQ2oupf60PM\/ZRpghvYmc1DuJDmay",
+        "role": "player"
+    }
+]
