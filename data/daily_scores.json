@@ -25,5 +25,14 @@
         "score": 310,
         "floor": 3,
         "created_at": "15:10:00"
+    },
+    {
+        "id": "scr_6b0731f93c0f35.72786617",
+        "username": "admin",
+        "date": "2026-11-25",
+        "seed": 1230267186,
+        "score": 3670,
+        "floor": 5,
+        "created_at": "20:07:37"
     }
 ]
