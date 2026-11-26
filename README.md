@@ -6,6 +6,7 @@ Bu depo, projenin 1. Hafta (Projelendirme, Gereksinimler ve Tasarım) teslimat b
 * **Ahmet Melih Karakaya 2407231054**
 * **Berkay Balaban 2407231012**
 * **Mustafa Arif Gürsel 2407231073**
+* **MMuhammet Ali Yavuz**
 
 ## 📑 1. Hafta Teslimat Belgeleri
 1. 📄 **[Yazılım Gereksinim Belgesi (SRS) ve Use Case'ler](docs/srs.md)**
